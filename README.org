@@ -1,0 +1,9 @@
+* trivial-renamer
+
+A library for managing and renaming named objects using rules and regex.
+
+|---------+------------------------------------------------------|
+| source  | git:https://github.com/stacksmith/trivial-renamer.git |
+| commit  | 46f4aaa                                              |
+| systems | trivial-renamer                                      |
+|---------+------------------------------------------------------|
