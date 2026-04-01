@@ -7,3 +7,4 @@ A library for managing and renaming named objects using rules and regex.
 | commit  | 46f4aaa                                              |
 | systems | trivial-renamer                                      |
 |---------+------------------------------------------------------|
+ 
